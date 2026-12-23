@@ -53,6 +53,10 @@ production tools. Each repo explains what I was trying to learn from it.
 
 | Project | What it is |
 |---|---|
+| [url-shortener-api](https://github.com/Shhrinkss/url-shortener-api) | A URL shortener API with FastAPI and SQLite — base62 short codes, custom aliases, expiry, click analytics and rate limiting. |
+| [realtime-chat-app](https://github.com/Shhrinkss/realtime-chat-app) | A realtime chat app with FastAPI WebSockets — chat rooms, presence and typing events, and message history in SQLite. |
+| [movie-recommendation-system](https://github.com/Shhrinkss/movie-recommendation-system) | Content-based and collaborative-filtering movie recommendations with scikit-learn, evaluated with RMSE and precision@k on sample data. |
+| [interview-dsa-patterns](https://github.com/Shhrinkss/interview-dsa-patterns) | Interview DSA patterns from scratch — two pointers, sliding window, union-find, trie, backtracking, DP patterns and more, with tests. |
 | [healthcare-data-pipeline](https://github.com/Shhrinkss/healthcare-data-pipeline) | A small ETL pipeline that fetches public healthcare data, cleans and validates it with pandas, and saves CSV/JSON outputs with a chart. |
 | [heart-disease-risk-predictor](https://github.com/Shhrinkss/heart-disease-risk-predictor) | A beginner machine-learning project exploring heart-disease risk prediction with scikit-learn. |
 | [creator-content-analytics](https://github.com/Shhrinkss/creator-content-analytics) | Analysing creator/content performance data with pandas to see what kind of posts do better. |
